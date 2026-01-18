@@ -1,0 +1,132 @@
+[33m979b3a2[m[33m ([m[1;36mHEAD[m[33m -> [m[1;32mmain[m[33m)[m cmtt
+ rag-node/.gitignore       |  3 [32m++[m[31m-[m
+ rag-node/credentials.json | 13 [31m-------------[m
+ 2 files changed, 2 insertions(+), 14 deletions(-)
+[33m65e3809[m cmt
+ frontend/.gitignore                                |   24 [32m+[m
+ frontend/README.md                                 |   73 [32m+[m
+ frontend/eslint.config.js                          |   23 [32m+[m
+ frontend/index.html                                |   13 [32m+[m
+ frontend/package-lock.json                         | 5208 [32m++++++++++++++++++++[m
+ frontend/package.json                              |   40 [32m+[m
+ frontend/postcss.config.js                         |    6 [32m+[m
+ frontend/public/vite.svg                           |    1 [32m+[m
+ frontend/src/App.css                               |   42 [32m+[m
+ frontend/src/App.tsx                               |  202 [32m+[m
+ frontend/src/assets/react.svg                      |    1 [32m+[m
+ frontend/src/components/ChatArea.tsx               |  173 [32m+[m
+ frontend/src/components/Sidebar.tsx                |   99 [32m+[m
+ frontend/src/components/ThemeToggle.tsx            |   45 [32m+[m
+ frontend/src/index.css                             |   19 [32m+[m
+ frontend/src/main.tsx                              |   10 [32m+[m
+ frontend/src/services/api.ts                       |   17 [32m+[m
+ frontend/tailwind.config.js                        |   17 [32m+[m
+ frontend/tsconfig.app.json                         |   28 [32m+[m
+ frontend/tsconfig.json                             |    7 [32m+[m
+ frontend/tsconfig.node.json                        |   26 [32m+[m
+ frontend/vite.config.ts                            |    7 [32m+[m
+ rag-node/.gitignore                                |    2 [32m+[m
+ rag-node/__pycache__/main.cpython-313.pyc          |  Bin [31m0[m -> [32m9432[m bytes
+ rag-node/credentials.json                          |   13 [32m+[m
+ rag-node/main.py                                   |  210 [32m+[m
+ rag-node/reproduce_issue.py                        |   23 [32m+[m
+ rag-node/requirements.txt                          |   10 [32m+[m
+ .../data_level0.bin                                |  Bin [31m0[m -> [32m628400[m bytes
+ .../header.bin                                     |  Bin [31m0[m -> [32m100[m bytes
+ .../length.bin                                     |    1 [32m+[m
+ .../link_lists.bin                                 |    0
+ .../data_level0.bin                                |  Bin [31m0[m -> [32m628400[m bytes
+ .../header.bin                                     |  Bin [31m0[m -> [32m100[m bytes
+ .../length.bin                                     |  Bin [31m0[m -> [32m400[m bytes
+ .../link_lists.bin                                 |    0
+ .../data_level0.bin                                |  Bin [31m0[m -> [32m628400[m bytes
+ .../header.bin                                     |  Bin [31m0[m -> [32m100[m bytes
+ .../length.bin                                     |    1 [32m+[m
+ .../link_lists.bin                                 |    0
+ .../data_level0.bin                                |  Bin [31m0[m -> [32m628400[m bytes
+ .../header.bin                                     |  Bin [31m0[m -> [32m100[m bytes
+ .../length.bin                                     |    1 [32m+[m
+ .../link_lists.bin                                 |    0
+ .../data_level0.bin                                |  Bin [31m0[m -> [32m628400[m bytes
+ .../header.bin                                     |  Bin [31m0[m -> [32m100[m bytes
+ .../length.bin                                     |    1 [32m+[m
+ .../link_lists.bin                                 |    0
+ .../data_level0.bin                                |  Bin [31m0[m -> [32m628400[m bytes
+ .../header.bin                                     |  Bin [31m0[m -> [32m100[m bytes
+ .../length.bin                                     |    1 [32m+[m
+ .../link_lists.bin                                 |    0
+ .../data_level0.bin                                |  Bin [31m0[m -> [32m628400[m bytes
+ .../header.bin                                     |  Bin [31m0[m -> [32m100[m bytes
+ .../length.bin                                     |    1 [32m+[m
+ .../link_lists.bin                                 |    0
+ .../data_level0.bin                                |  Bin [31m0[m -> [32m628400[m bytes
+ .../header.bin                                     |  Bin [31m0[m -> [32m100[m bytes
+ .../length.bin                                     |  Bin [31m0[m -> [32m400[m bytes
+ .../link_lists.bin                                 |    0
+ .../data_level0.bin                                |  Bin [31m0[m -> [32m628400[m bytes
+ .../header.bin                                     |  Bin [31m0[m -> [32m100[m bytes
+ .../length.bin                                     |    1 [32m+[m
+ .../link_lists.bin                                 |    0
+ .../data_level0.bin                                |  Bin [31m0[m -> [32m628400[m bytes
+ .../header.bin                                     |  Bin [31m0[m -> [32m100[m bytes
+ .../length.bin                                     |    1 [32m+[m
+ .../link_lists.bin                                 |    0
+ .../data_level0.bin                                |  Bin [31m0[m -> [32m628400[m bytes
+ .../header.bin                                     |  Bin [31m0[m -> [32m100[m bytes
+ .../length.bin                                     |    1 [32m+[m
+ .../link_lists.bin                                 |    0
+ rag-node/vector_db/chroma.sqlite3                  |  Bin [31m0[m -> [32m15486976[m bytes
+ .../data_level0.bin                                |  Bin [31m0[m -> [32m628400[m bytes
+ .../header.bin                                     |  Bin [31m0[m -> [32m100[m bytes
+ .../length.bin                                     |  Bin [31m0[m -> [32m400[m bytes
+ .../link_lists.bin                                 |    0
+ .../data_level0.bin                                |  Bin [31m0[m -> [32m628400[m bytes
+ .../header.bin                                     |  Bin [31m0[m -> [32m100[m bytes
+ .../length.bin                                     |  Bin [31m0[m -> [32m400[m bytes
+ .../link_lists.bin                                 |    0
+ .../data_level0.bin                                |  Bin [31m0[m -> [32m628400[m bytes
+ .../header.bin                                     |  Bin [31m0[m -> [32m100[m bytes
+ .../length.bin                                     |    1 [32m+[m
+ .../link_lists.bin                                 |    0
+ .../data_level0.bin                                |  Bin [31m0[m -> [32m628400[m bytes
+ .../header.bin                                     |  Bin [31m0[m -> [32m100[m bytes
+ .../length.bin                                     |  Bin [31m0[m -> [32m400[m bytes
+ .../link_lists.bin                                 |    0
+ .../data_level0.bin                                |  Bin [31m0[m -> [32m628400[m bytes
+ .../header.bin                                     |  Bin [31m0[m -> [32m100[m bytes
+ .../length.bin                                     |    1 [32m+[m
+ .../link_lists.bin                                 |    0
+ .../data_level0.bin                                |  Bin [31m0[m -> [32m628400[m bytes
+ .../header.bin                                     |  Bin [31m0[m -> [32m100[m bytes
+ .../length.bin                                     |    1 [32m+[m
+ .../link_lists.bin                                 |    0
+ .../data_level0.bin                                |  Bin [31m0[m -> [32m628400[m bytes
+ .../header.bin                                     |  Bin [31m0[m -> [32m100[m bytes
+ .../length.bin                                     |  Bin [31m0[m -> [32m400[m bytes
+ .../link_lists.bin                                 |    0
+ .../data_level0.bin                                |  Bin [31m0[m -> [32m628400[m bytes
+ .../header.bin                                     |  Bin [31m0[m -> [32m100[m bytes
+ .../length.bin                                     |    1 [32m+[m
+ .../link_lists.bin                                 |    0
+ .../data_level0.bin                                |  Bin [31m0[m -> [32m628400[m bytes
+ .../header.bin                                     |  Bin [31m0[m -> [32m100[m bytes
+ .../length.bin                                     |    1 [32m+[m
+ .../link_lists.bin                                 |    0
+ .../data_level0.bin                                |  Bin [31m0[m -> [32m628400[m bytes
+ .../header.bin                                     |  Bin [31m0[m -> [32m100[m bytes
+ .../length.bin                                     |    1 [32m+[m
+ .../link_lists.bin                                 |    0
+ .../data_level0.bin                                |  Bin [31m0[m -> [32m6767868[m bytes
+ .../header.bin                                     |  Bin [31m0[m -> [32m100[m bytes
+ .../index_metadata.pickle                          |  Bin [31m0[m -> [32m99216[m bytes
+ .../length.bin                                     |  Bin [31m0[m -> [32m4308[m bytes
+ .../link_lists.bin                                 |  Bin [31m0[m -> [32m9408[m bytes
+ .../data_level0.bin                                |  Bin [31m0[m -> [32m628400[m bytes
+ .../header.bin                                     |  Bin [31m0[m -> [32m100[m bytes
+ .../length.bin                                     |    1 [32m+[m
+ .../link_lists.bin                                 |    0
+ .../data_level0.bin                                |  Bin [31m0[m -> [32m628400[m bytes
+ .../header.bin                                     |  Bin [31m0[m -> [32m100[m bytes
+ .../length.bin                                     |  Bin [31m0[m -> [32m400[m bytes
+ .../link_lists.bin                                 |    0
+ 126 files changed, 6355 insertions(+)
